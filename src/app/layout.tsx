@@ -19,13 +19,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="es" className={`${geistSans.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-gray-50 text-gray-900">
         <div className="flex-1">{children}</div>
-        <footer className="border-t bg-white py-4 text-center text-sm text-gray-500">
+        <footer className="py-3 text-center text-xs text-gray-400">
           Desarrollado por{" "}
           <a
             href="https://www.piazaniboni.com/"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-medium text-gray-800 underline"
+            className="underline hover:text-gray-500"
           >
             piazaniboni.com
           </a>

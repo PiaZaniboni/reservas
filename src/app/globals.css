@@ -19,16 +19,23 @@ body {
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
 
-button,
-input,
-select,
-textarea {
-  color: inherit;
+@layer base {
+  button,
+  input,
+  select,
+  textarea {
+    color: inherit;
+  }
 }
 
 .panel-oscuro {
   color-scheme: dark;
   background: #0a0a0a;
   color: #ededed;
+  display: flow-root;
   min-height: calc(100vh - 3.5rem);
+}
+
+body:has(.panel-oscuro) {
+  background: #0a0a0a;
 }
